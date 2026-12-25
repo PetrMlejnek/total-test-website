@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://totaltest.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totaltest.org/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://totaltest.org/cs/"/>
+  </url>
+  <url>
+    <loc>https://totaltest.org/cs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totaltest.org/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://totaltest.org/cs/"/>
+  </url>
+  <url>
+    <loc>https://totaltest.org/disk-test.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totaltest.org/disk-test.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://totaltest.org/cs/test-disku.html"/>
+  </url>
+  <url>
+    <loc>https://totaltest.org/cs/test-disku.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totaltest.org/disk-test.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://totaltest.org/cs/test-disku.html"/>
+  </url>
+  <url>
+    <loc>https://totaltest.org/pc-stress-test.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totaltest.org/pc-stress-test.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://totaltest.org/cs/zatezovy-test-pc.html"/>
+  </url>
+  <url>
+    <loc>https://totaltest.org/cs/zatezovy-test-pc.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totaltest.org/pc-stress-test.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://totaltest.org/cs/zatezovy-test-pc.html"/>
+  </url>
+</urlset>

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Total PC Stress Test – free CPU and RAM stress test for Windows</title>
+<meta name="description" content="A free Windows program that loads the processor and memory of a desktop or laptop, checks every result and tells you whether the computer stayed stable. One file, nothing to install.">
+<link rel="canonical" href="https://totaltest.org/pc-stress-test.html">
+<link rel="alternate" hreflang="en" href="https://totaltest.org/pc-stress-test.html">
+<link rel="alternate" hreflang="cs" href="https://totaltest.org/cs/zatezovy-test-pc.html">
+<link rel="alternate" hreflang="x-default" href="https://totaltest.org/pc-stress-test.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Total Test">
+<meta property="og:title" content="Total PC Stress Test – free CPU and RAM stress test for Windows">
+<meta property="og:description" content="A free Windows program that loads the processor and memory of a desktop or laptop, checks every result and tells you whether the computer stayed stable. One file, nothing to install.">
+<meta property="og:url" content="https://totaltest.org/pc-stress-test.html">
+<meta property="og:image" content="https://totaltest.org/img/pc-stress-test-running.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo-pc-stress-test.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Total PC Stress Test",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 7, Windows 10, Windows 11",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Petr Mlejnek" },
+  "license": "https://opensource.org/licenses/MIT",
+  "downloadUrl": "https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest",
+  "url": "https://totaltest.org/pc-stress-test.html"
+}
+</script>
+</head>
+<body class="stress">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
+    <nav class="site-nav" aria-label="Tools">
+      <a href="disk-test.html">Total Disk Test</a>
+      <a href="pc-stress-test.html" aria-current="page">Total PC Stress Test</a>
+    </nav>
+    <a class="lang" href="cs/zatezovy-test-pc.html" lang="cs" hreflang="cs">Česky</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-title">
+      <img src="img/logo-pc-stress-test.png" alt="" width="60" height="60">
+      <h1>Total PC Stress Test</h1>
+    </div>
+    <p class="lead">Loads the processor and memory of a desktop or laptop and tells you in plain language whether the computer stayed stable.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download for Windows 10 and 11</a>
+      <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest-Win7.exe">Download for Windows 7</a>
+    </div>
+    <p class="meta" data-release="PetrMlejnek/total-pc-stress-test" data-asset="TotalPcStressTest.exe" data-template="Version {version} · released {date} · {size} · free">Free · one file · nothing to install</p>
+
+    <figure>
+      <div class="frame"><img src="img/pc-stress-test-running.png" alt="The Total PC Stress Test window during a combined CPU and RAM test: result tiles and load charts" width="1220" height="920"></div>
+      <figcaption>A short demonstration run that loads 3 of 12 processor threads and 1 GB of memory.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>When to use it</h2>
+    <div class="grid">
+      <div class="feature">
+        <h3>New or second-hand memory or processor</h3>
+        <p>After fitting it, check whether the computer computes and writes to memory correctly under load.</p>
+      </div>
+      <div class="feature">
+        <h3>XMP, EXPO or overclocking</h3>
+        <p>After changing BIOS settings, check whether the computer stayed stable.</p>
+      </div>
+      <div class="feature">
+        <h3>The computer freezes or restarts</h3>
+        <p>When it happens for no clear reason, the test helps to find out whether the processor or the memory may be behind it.</p>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>Save your work before you start.</strong>
+      An unstable computer can freeze or restart during the test. The test also heats the processor strongly, so make sure the cooling works. The program does not stop the test when the computer gets too hot; protection against overheating is left to the processor and the BIOS.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="feature">
+        <h3>CPU test</h3>
+        <p>Every processor thread keeps computing tasks whose correct result is known in advance, and every result is checked. An error is reported for a specific core.</p>
+      </div>
+      <div class="feature">
+        <h3>RAM test</h3>
+        <p>Writes patterns to the free memory and reads them back. Every error is reported with its address, the value written and the value read.</p>
+      </div>
+      <div class="feature">
+        <h3>Three modes</h3>
+        <p>CPU and RAM together, CPU only, or RAM only. From 10 minutes to 8 hours, or until stopped.</p>
+      </div>
+      <div class="feature">
+        <h3>Charts like Task Manager</h3>
+        <p>Total CPU load, the load of every processor thread, memory in use and the processor's frequency.</p>
+      </div>
+      <div class="feature">
+        <h3>A log that survives a crash</h3>
+        <p>An error is written to disk the moment the test finds it. If the computer freezes or restarts, the next start tells you so.</p>
+      </div>
+      <div class="feature">
+        <h3>Light load</h3>
+        <p>Finds a computer that is unstable only under a light, changing load, typically after undervolting the processor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>How to test a computer</h2>
+    <ol class="steps">
+      <li><strong>Save your work and close other programs</strong><span>On a laptop, plug in the charger: on battery the processor does not run at full power.</span></li>
+      <li><strong>Leave CPU and RAM selected and pick a duration</strong><span>10 minutes for a first look. An hour or more before you trust new memory or a new BIOS setting.</span></li>
+      <li><strong>Press Start test</strong><span>The test runs at a lower priority, so the computer can still be used, only it responds more slowly.</span></li>
+      <li><strong>Read the verdict</strong><span>You can save a report with the computer's details, the result and the log to a file.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Understanding the result</h2>
+    <div class="verdicts">
+      <div class="verdict bad"><strong>Errors</strong><span>An error found is a reliable finding: a sound computer always gets these calculations and memory writes right. The computer is not stable.</span></div>
+      <div class="verdict ok"><strong>No errors</strong><span>Within the scope the test really had, the computer worked correctly. That raises confidence, but it does not prove stability. The longer the test runs, the more it tells.</span></div>
+      <div class="verdict warn"><strong>Caution</strong><span>The calculations were correct, but Windows logged hardware errors during the test. The log says what reported each of them.</span></div>
+    </div>
+    <p class="tip">If the computer freezes, restarts or shows a blue screen during the test, that is a result too: it is not stable.</p>
+
+    <figure style="margin-top: 30px">
+      <div class="frame"><img src="img/pc-stress-test-errors.png" alt="The Total PC Stress Test window after a test that found errors: the result Errors and a processor thread marked in red" width="1220" height="920" loading="lazy"></div>
+      <figcaption>A test that found errors. The errors in this picture were injected on purpose to show how they are reported.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>What a test under Windows cannot do</h2>
+    <ul class="plain">
+      <li><strong>Memory that Windows and running programs are using cannot be tested.</strong> The program checks only the free part and shows what share of the installed memory that is. For a definite verdict on a memory module, use a tester that boots from a USB stick outside Windows, such as MemTest86 or Memtest86+.</li>
+      <li><strong>A pass is not proof.</strong> Some faults show only after hours or at a certain temperature.</li>
+      <li><strong>The graphics card, the disks and the power supply are not tested.</strong> <a href="disk-test.html">Total Disk Test</a> checks the disks.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2>Download and run</h2>
+    <p class="intro">The program is a single file. Nothing is installed and no administrator rights are needed.</p>
+    <div class="downloads">
+      <div class="download">
+        <h3>Windows 10 and 11</h3>
+        <p><code>TotalPcStressTest.exe</code>, for 64-bit and 32-bit Windows.</p>
+        <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe">Download</a>
+      </div>
+      <div class="download">
+        <h3>Windows 7</h3>
+        <p><code>TotalPcStressTest-Win7.exe</code>, the same program built for what Windows 7 has built in.</p>
+        <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest-Win7.exe">Download</a>
+      </div>
+    </div>
+    <ul class="plain">
+      <li><strong>Windows may warn you before it starts.</strong> The files are not digitally signed, so a warning about an unrecognised app may appear. Choose <em>More info</em> and then <em>Run anyway</em>. Smart App Control in Windows 11, where it is turned on, can block an unsigned program outright.</li>
+      <li><strong>Updating:</strong> download the newer file and replace the old one. Your settings and logs are kept.</li>
+      <li><strong>The program is new.</strong> So far it has been verified mostly with short runs on one desktop PC with Windows 11 and on one old PC with 32-bit Windows 7. The <a href="https://github.com/PetrMlejnek/total-pc-stress-test#project-status">table on GitHub</a> lists what has and has not been verified.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Can the test harm my computer?</summary>
+        <p>The test loads the processor fully and heats it strongly. Protection against overheating is left to the processor and the BIOS, which slow the processor down or switch the computer off; the program itself does not stop the test when the computer gets too hot. So make sure the cooling works and save your work first.</p>
+      </details>
+      <details>
+        <summary>How long should the test run?</summary>
+        <p>10 minutes is enough for a first look. Let it run for an hour or more before you trust new memory or a new BIOS setting. A test shorter than about an hour says in its result that it is too short to prove stability.</p>
+      </details>
+      <details>
+        <summary>Does it replace MemTest86?</summary>
+        <p>No. Under Windows only the free memory can be tested. A tester that boots from a USB stick outside Windows sees all of the memory. Total PC Stress Test is a simple first check.</p>
+      </details>
+      <details>
+        <summary>Is it really free?</summary>
+        <p>Yes. Nothing is locked and the program never asks for money by itself. If you like, you can thank the author with a voluntary contribution.</p>
+      </details>
+      <details>
+        <summary>Does the program send my data anywhere?</summary>
+        <p>No. The program never connects to the internet: it does not check for updates and it sends nothing anywhere.</p>
+      </details>
+    </div>
+    <ul class="links">
+      <li><a href="https://github.com/PetrMlejnek/total-pc-stress-test#readme">Full guide</a></li>
+      <li><a href="https://github.com/PetrMlejnek/total-pc-stress-test">Source code on GitHub</a></li>
+      <li><a href="https://github.com/PetrMlejnek/total-pc-stress-test/issues/new/choose">Report a problem</a></li>
+      <li><a href="disk-test.html">Disk health check: Total Disk Test</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Links">
+      <a href="https://github.com/PetrMlejnek/total-disk-test">Total Disk Test on GitHub</a>
+      <a href="https://github.com/PetrMlejnek/total-pc-stress-test">Total PC Stress Test on GitHub</a>
+      <a href="https://ko-fi.com/petrmlejnek">Support the author</a>
+    </nav>
+    <p>© 2026 Petr Mlejnek. The programs are free software under the MIT license and come with no warranty. The mark is based on Petr Mlejnek's trademark.</p>
+    <p>This site uses no cookies and no visitor tracking. It loads the current version number from GitHub.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
