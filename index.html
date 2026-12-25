@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Total Test – free disk health check and PC stress test for Windows</title>
-<meta name="description" content="Total Disk Test checks hard disks, SSDs and flash drives. Total PC Stress Test loads the processor and memory and tells you whether the computer is stable. Free, one file, nothing to install, Windows 7 to 11.">
+<meta name="description" content="Total Disk Test checks hard disks, SSDs and flash drives. Total PC Stress Test loads the processor and memory and tells you whether the computer stayed stable. Free, one file, nothing to install, Windows 7 to 11.">
 <link rel="canonical" href="https://totaltest.org/">
 <link rel="alternate" hreflang="en" href="https://totaltest.org/">
 <link rel="alternate" hreflang="cs" href="https://totaltest.cz/">
@@ -12,19 +12,23 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Total Test">
 <meta property="og:title" content="Total Test – free disk health check and PC stress test for Windows">
-<meta property="og:description" content="Total Disk Test checks hard disks, SSDs and flash drives. Total PC Stress Test loads the processor and memory and tells you whether the computer is stable. Free, one file, nothing to install, Windows 7 to 11.">
+<meta property="og:description" content="Total Disk Test checks hard disks, SSDs and flash drives. Total PC Stress Test loads the processor and memory and tells you whether the computer stayed stable. Free, one file, nothing to install, Windows 7 to 11.">
 <meta property="og:url" content="https://totaltest.org/">
 <meta property="og:image" content="https://totaltest.org/img/disk-test-hdd.png">
+<meta property="og:image:width" content="1204">
+<meta property="og:image:height" content="881">
+<meta property="og:image:alt" content="The Total Disk Test window with the disk status and the map of a surface test">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo-disk-test.png">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
+    <a class="brand" href="./"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
     <nav class="site-nav" aria-label="Tools">
       <a href="disk-test.html">Total Disk Test</a>
       <a href="pc-stress-test.html">Total PC Stress Test</a>
@@ -33,19 +37,23 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 
 <section class="hero">
   <div class="wrap">
     <p class="eyebrow">Free tools for Windows</p>
-    <h1>Find out whether your computer is healthy</h1>
+    <h1>Find out whether your disks, processor and memory are healthy</h1>
     <p class="lead">Total Disk Test checks your disks. Total PC Stress Test loads the processor and memory. Both give the result in plain words, and each is a single small file that you just run.</p>
-    <ul class="chips">
+    <div class="actions">
+      <a class="btn btn-primary disk" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download Total Disk Test</a>
+      <a class="btn btn-primary stress" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download Total PC Stress Test</a>
+    </div>
+    <ul class="chips" role="list">
       <li>Free, no ads</li>
       <li>Nothing to install</li>
       <li>Windows 7 to 11</li>
       <li>14 languages</li>
-      <li>Never connect to the internet</li>
+      <li>Work offline, send no data</li>
       <li>Open source</li>
     </ul>
   </div>
@@ -62,22 +70,22 @@
           <h2><a href="disk-test.html">Total Disk Test</a></h2>
         </div>
         <p class="tagline">Is your disk healthy?</p>
-        <p>Reads the health data the disk keeps about itself and says Good, Caution or Bad, with the reason. A surface test then shows the bad and slow places on a map.</p>
+        <p>Reads the health data the disk keeps about itself and says Good, Caution or Bad, with the reason. A surface test then shows the bad and slow blocks on a map.</p>
         <ul>
           <li>Hard disks, SSDs, NVMe, disks in USB enclosures, flash drives and memory cards</li>
           <li>A quick test in about a minute, a full test of every sector</li>
-          <li>Tells a counterfeit flash drive with fake capacity from a real one</li>
+          <li>Exposes a counterfeit flash drive with fake capacity, using the full write test, which erases the drive</li>
         </ul>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download for Windows 10 and 11</a>
-          <a href="disk-test.html">Windows 7 and details&nbsp;→</a>
+          <a class="btn btn-primary" aria-label="Download for Windows 10 and 11: Total Disk Test" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download for Windows 10 and 11</a>
+          <a href="disk-test.html" aria-label="Windows 7 and details: Total Disk Test">Windows 7 and details&nbsp;→</a>
         </div>
         <p class="meta" data-release="PetrMlejnek/total-disk-test" data-asset="TotalDiskTest.exe" data-template="Version {version} · {date} · {size}">One file, nothing to install</p>
       </div>
     </article>
 
     <article class="product stress">
-      <a class="shot" href="pc-stress-test.html" tabindex="-1" aria-hidden="true"><img src="img/pc-stress-test-running.png" alt="" width="1220" height="920"></a>
+      <a class="shot" href="pc-stress-test.html" tabindex="-1" aria-hidden="true"><img src="img/pc-stress-test-running.png" alt="" width="1204" height="881"></a>
       <div class="body">
         <div class="title">
           <img src="img/logo-pc-stress-test.png" alt="" width="44" height="44">
@@ -91,8 +99,8 @@
           <li>The log is saved as the test runs, so it survives a crash</li>
         </ul>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download for Windows 10 and 11</a>
-          <a href="pc-stress-test.html">Windows 7 and details&nbsp;→</a>
+          <a class="btn btn-primary" aria-label="Download for Windows 10 and 11: Total PC Stress Test" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download for Windows 10 and 11</a>
+          <a href="pc-stress-test.html" aria-label="Windows 7 and details: Total PC Stress Test">Windows 7 and details&nbsp;→</a>
         </div>
         <p class="meta" data-release="PetrMlejnek/total-pc-stress-test" data-asset="TotalPcStressTest.exe" data-template="Version {version} · {date} · {size}">One file, nothing to install</p>
       </div>
@@ -107,7 +115,7 @@
     <div class="grid">
       <div class="feature">
         <h3>Results in plain words</h3>
-        <p>They do not leave you with a table of numbers. They say what they found, what it means and what to do about it.</p>
+        <p>They do not leave you with just a table of numbers. They say what they found, what it means and what to do about it.</p>
       </div>
       <div class="feature">
         <h3>One file, no installation</h3>
@@ -115,7 +123,7 @@
       </div>
       <div class="feature">
         <h3>Honest about what a test cannot do</h3>
-        <p>Every result states what the test really checked and what it did not. A clean result is never presented as a guarantee.</p>
+        <p>The stress test states what it actually covered and what it did not. The disk test says when a quick test checked only samples and when a read test could not check part of the disk. A result with no errors is not a guarantee.</p>
       </div>
       <div class="feature">
         <h3>They run on old computers too</h3>
@@ -136,9 +144,9 @@
 <section>
   <div class="wrap">
     <h2>How to start</h2>
-    <ol class="steps cols">
+    <ol class="steps cols" role="list">
       <li><strong>Download the file</strong><span>There is one file for Windows 10 and 11 and another for Windows 7. Both are on each tool's page.</span></li>
-      <li><strong>Run it</strong><span>Nothing is installed. The files are not digitally signed, so Windows may show a warning the first time you run them: choose More info and then Run anyway.</span></li>
+      <li><strong>Run it</strong><span>Nothing is installed. The files are not digitally signed, so Windows may show a warning the first time you run them: choose <em>More info</em> and then <em>Run anyway</em>.</span></li>
       <li><strong>Read the result</strong><span>The disk status shows as soon as the program starts. The stress test runs for as long as you choose and ends with a verdict.</span></li>
     </ol>
   </div>
@@ -147,7 +155,7 @@
 <section class="alt">
   <div class="wrap">
     <h2>Free, and it stays free</h2>
-    <p class="intro">Nothing in the programs is locked and they never ask for money by themselves. If they helped you, you can thank the author with a voluntary contribution at <a href="https://ko-fi.com/petrmlejnek">ko-fi.com/petrmlejnek</a>. A contribution is a thank-you; it does not buy support or a warranty.</p>
+    <p class="intro">Nothing in the programs is locked and they never ask you for money. If they helped you, you can thank the author with a voluntary contribution at <a href="https://ko-fi.com/petrmlejnek">ko-fi.com/petrmlejnek</a>. A contribution is a thank-you; it does not buy support or a warranty.</p>
   </div>
 </section>
 

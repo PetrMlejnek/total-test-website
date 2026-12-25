@@ -15,6 +15,9 @@
 <meta property="og:description" content="A free Windows program that tells you whether a hard disk, SSD or flash drive is healthy: SMART status, temperature, a surface test with a map of bad blocks, and a fake-capacity check. One file, nothing to install.">
 <meta property="og:url" content="https://totaltest.org/disk-test.html">
 <meta property="og:image" content="https://totaltest.org/img/disk-test-hdd.png">
+<meta property="og:image:width" content="1204">
+<meta property="og:image:height" content="881">
+<meta property="og:image:alt" content="The Total Disk Test window with a failing hard disk: status Bad, and the map of a full read test with bad and slow blocks">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo-disk-test.png">
@@ -28,17 +31,18 @@
   "operatingSystem": "Windows 7, Windows 10, Windows 11",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Petr Mlejnek" },
-  "license": "https://opensource.org/licenses/MIT",
+  "license": "https://opensource.org/license/mit",
   "downloadUrl": "https://github.com/PetrMlejnek/total-disk-test/releases/latest",
   "url": "https://totaltest.org/disk-test.html"
 }
 </script>
 </head>
 <body class="disk">
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
+    <a class="brand" href="./"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
     <nav class="site-nav" aria-label="Tools">
       <a href="disk-test.html" aria-current="page">Total Disk Test</a>
       <a href="pc-stress-test.html">Total PC Stress Test</a>
@@ -47,10 +51,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 
 <section class="hero">
   <div class="wrap">
+    <p class="eyebrow">Free tool for Windows</p>
     <div class="hero-title">
       <img src="img/logo-disk-test.png" alt="" width="60" height="60">
       <h1>Total Disk Test</h1>
@@ -60,10 +65,10 @@
       <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download for Windows 10 and 11</a>
       <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest-Win7.exe">Download for Windows 7</a>
     </div>
-    <p class="meta" data-release="PetrMlejnek/total-disk-test" data-asset="TotalDiskTest.exe" data-template="Version {version} · released {date} · {size} · free">Free · one file · nothing to install</p>
+    <p class="meta" data-release="PetrMlejnek/total-disk-test" data-asset="TotalDiskTest.exe" data-template="Version {version} · {date} · {size}">Free · one file · nothing to install</p>
 
     <figure>
-      <div class="frame"><img src="img/disk-test-hdd.png" alt="The Total Disk Test window with a failing hard disk: status Bad, and the map of a full read test with bad and slow blocks" width="1204" height="881"></div>
+      <div class="frame"><a href="img/disk-test-hdd.png"><img src="img/disk-test-hdd.png" alt="The Total Disk Test window with a failing hard disk: status Bad, and the map of a full read test with bad and slow blocks" width="1204" height="881"></a></div>
       <figcaption>A failing hard disk: status Bad, and a full read test that found unreadable blocks (red) and slow ones (orange). The picture shows made-up example data, not a real disk.</figcaption>
     </figure>
   </div>
@@ -83,25 +88,25 @@
       </div>
       <div class="feature">
         <h3>Counterfeit flash drives</h3>
-        <p>The full write test proves that a flash drive or memory card really has the capacity it claims.</p>
+        <p>The full write test, which erases the drive, shows whether a flash drive or memory card really has the capacity it claims. So far this has been checked only on imitations of a counterfeit; memory cards have not been tried yet.</p>
       </div>
       <div class="feature">
         <h3>Life, temperature, usage</h3>
-        <p>SSD life remaining, total data written, power-on hours, power-on count, and temperature with a live chart.</p>
+        <p>SSD life remaining, total data written, power-on hours, power-on count and temperature with a live chart.</p>
       </div>
       <div class="feature">
         <h3>Every value explained</h3>
         <p>Every SMART attribute has a coloured status mark and an explanation in plain language: what it means and when there is reason to worry.</p>
       </div>
       <div class="feature">
-        <h3>The disk's own self-test</h3>
+        <h3>Disk self-test</h3>
         <p>Starts the check the disk runs with its own electronics, short or extended, and reads its result.</p>
       </div>
     </div>
 
     <div class="note">
       <strong>The write test erases the disk.</strong>
-      A read test changes nothing on the disk. The write test removes all partitions and overwrites data, so use it only on a disk whose contents you no longer need. The program asks you to confirm first.
+      A read test changes nothing on the disk. The write test removes all partitions and overwrites data, so use it only on a disk whose contents you no longer need. The same goes for the quick write test and for both tests in sequence. The program asks you to confirm first.
     </div>
   </div>
 </section>
@@ -109,21 +114,21 @@
 <section>
   <div class="wrap">
     <h2>How to check a disk</h2>
-    <ol class="steps">
+    <ol class="steps" role="list">
       <li><strong>Look at Disk status</strong><span>Pick the disk at the top of the window. Bad means the disk should not be used for anything you care about.</span></li>
       <li><strong>Run the quick read test</strong><span>Red blocks or many orange ones mean the disk is damaged.</span></li>
-      <li><strong>Want to be sure? The full read test</strong><span>It reads the whole disk. On large disks it takes hours and can run in the background.</span></li>
-      <li><strong>An empty disk: both tests in sequence</strong><span>For a disk you are about to wipe anyway this is the most thorough check: the whole disk is written and then read.</span></li>
+      <li><strong>Want to be more certain? The full read test</strong><span>It goes over the whole disk. On large disks it takes hours and can run in the background. On an SSD, and on a hard disk that supports TRIM, it truly checks only the places that hold data; the result says how much of the disk was empty space.</span></li>
+      <li><strong>An empty disk: both tests in sequence</strong><span>For a disk you are about to wipe anyway, this is the most thorough check: a hard disk is written and then read as a whole; on an SSD or flash drive the written data is read back and compared. A write test on its own does not read a hard disk back.</span></li>
     </ol>
-    <p class="tip">Test one disk at a time. A faulty disk can hold up the other disks in the same enclosure and distort their results.</p>
+    <p class="tip">Test one disk at a time. A faulty disk can hold up the other disks in the same enclosure and distort their results. If a test ends early by itself, the disk is faulty or badly connected: try another cable, enclosure or port once, and if the result is the same, stop using the disk.</p>
 
     <div class="gallery">
       <figure>
-        <div class="frame"><img src="img/disk-test-ssd.png" alt="Total Disk Test with a worn-out SSD: status Bad, 3 % of life remaining" width="1204" height="881" loading="lazy"></div>
+        <div class="frame"><a href="img/disk-test-ssd.png"><img src="img/disk-test-ssd.png" alt="Total Disk Test with a worn-out SSD: status Bad, 3 % of life remaining" width="1204" height="881" loading="lazy"></a></div>
         <figcaption>A worn-out SSD with 3 % of its life remaining, after a quick read test. Example data.</figcaption>
       </figure>
       <figure>
-        <div class="frame"><img src="img/disk-test-dark.png" alt="Total Disk Test in the dark look with the SMART table" width="1204" height="881" loading="lazy"></div>
+        <div class="frame"><a href="img/disk-test-dark.png"><img src="img/disk-test-dark.png" alt="Total Disk Test in the dark look with the SMART table" width="1204" height="881" loading="lazy"></a></div>
         <figcaption>The dark look with the SMART table. The program can follow the Windows setting.</figcaption>
       </figure>
     </div>
@@ -137,9 +142,9 @@
       <div class="verdict ok"><strong>Good</strong><span>SMART reports no problem.</span></div>
       <div class="verdict warn"><strong>Caution</strong><span>The disk still works, but shows signs of wear or damage. Back up your data and plan a replacement.</span></div>
       <div class="verdict bad"><strong>Bad</strong><span>Stop relying on the disk.</span></div>
-      <div class="verdict"><strong>Unknown</strong><span>The disk or its USB adapter does not provide SMART data. Flash drives and memory cards never do; only a surface test says something about them.</span></div>
+      <div class="verdict"><strong>Unknown</strong><span>The disk or its USB adapter does not provide SMART data. Flash drives and memory cards as a rule do not; only a surface test can tell you anything about them.</span></div>
     </div>
-    <p class="tip">No test can promise that a disk will not fail tomorrow. Keep backups.</p>
+    <p class="tip">A test that finds no errors does not make a disk with the status Bad healthy: a worn-out SSD can read back what was just written and still lose older data. No test can promise that a disk will not fail tomorrow. Keep backups.</p>
   </div>
 </section>
 
@@ -150,17 +155,17 @@
     <div class="downloads">
       <div class="download">
         <h3>Windows 10 and 11</h3>
-        <p><code>TotalDiskTest.exe</code>, for 64-bit and 32-bit Windows.</p>
-        <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe">Download</a>
+        <p><code>TotalDiskTest.exe</code>, for 64‑bit and 32‑bit Windows.</p>
+        <a class="btn btn-primary" aria-label="Download TotalDiskTest.exe for Windows 10 and 11" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe">Download</a>
       </div>
       <div class="download">
         <h3>Windows 7</h3>
-        <p><code>TotalDiskTest-Win7.exe</code>, the same program built for what Windows 7 has built in.</p>
-        <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest-Win7.exe">Download</a>
+        <p><code>TotalDiskTest-Win7.exe</code>, the same program, built for .NET Framework 3.5, which is part of Windows 7.</p>
+        <a class="btn btn-secondary" aria-label="Download TotalDiskTest-Win7.exe for Windows 7" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest-Win7.exe">Download</a>
       </div>
     </div>
-    <ul class="plain">
-      <li><strong>Windows may warn you before it starts.</strong> The program is not digitally signed, so the warning "Windows protected your PC" may appear the first time you run it. Choose <em>More info</em> and then <em>Run anyway</em>. The checksum of each file is in the <a href="https://github.com/PetrMlejnek/total-disk-test/releases/latest">release notes</a>.</li>
+    <ul class="plain" role="list">
+      <li><strong>Windows may warn you before the program starts.</strong> The program is not digitally signed, so the warning "Windows protected your PC" may appear the first time you run it. Choose <em>More info</em> and then <em>Run anyway</em>. Smart App Control in Windows 11, where it is turned on, can block an unsigned program outright. The checksum of each file is in the <a href="https://github.com/PetrMlejnek/total-disk-test/releases/latest">release notes</a>.</li>
       <li><strong>The program asks for administrator rights.</strong> It needs them to read SMART data and to access the disk directly.</li>
       <li><strong>Updating:</strong> download the newer file and replace the old one. Your language setting is kept.</li>
     </ul>
@@ -170,21 +175,21 @@
 <section class="alt">
   <div class="wrap">
     <h2>What it works with</h2>
-    <div class="grid">
+    <div class="grid three">
       <div class="feature">
         <h3>Disks</h3>
-        <p>Hard disks and SSDs on SATA, NVMe disks, disks in USB enclosures, flash drives, memory cards and old IDE disks.</p>
+        <p>Hard disks and SSDs on SATA, NVMe disks, disks in USB enclosures, flash drives, memory cards and old IDE disks. Never connect or disconnect an IDE disk while the computer is on.</p>
       </div>
       <div class="feature">
         <h3>Windows</h3>
-        <p>Windows 7 to 11, 32-bit and 64-bit. So far it has been tried on Windows 11 and on 32-bit Windows 7.</p>
+        <p>Windows 7 to 11, 32-bit and 64-bit. So far it has been tried on Windows 11 and on 32-bit Windows 7, not yet on Windows 10, 8 or 8.1.</p>
       </div>
       <div class="feature">
         <h3>Languages</h3>
-        <p>Czech, English, German, Spanish, French, Italian, Dutch, Polish, Portuguese, Russian, Slovak, Ukrainian, Chinese and Japanese.</p>
+        <p>Czech, English, German, Spanish, French, Italian, Dutch, Polish, Brazilian Portuguese, Russian, Slovak, Ukrainian, Simplified Chinese and Japanese. Czech and English are written by the author; the others are machine translations not yet reviewed by a native speaker.</p>
       </div>
     </div>
-    <p class="intro">The program is tried on real disks, and the list of what has and has not been verified is public: <a href="https://github.com/PetrMlejnek/total-disk-test/blob/main/docs/tested-hardware.md">What has been verified</a>.</p>
+    <p class="intro">The program is tried on real disks, and the list of what has and has not been verified is public: <a href="https://github.com/PetrMlejnek/total-disk-test/blob/main/docs/tested-hardware.md">What has been tested</a>.</p>
   </div>
 </section>
 
@@ -194,11 +199,11 @@
     <div class="faq">
       <details>
         <summary>Will a test erase my data?</summary>
-        <p>A read test, reading SMART data and the disk's self-test change nothing on the disk. Only the write test erases data, and it asks you to confirm before it starts.</p>
+        <p>A read test, reading SMART data and the disk's self-test change nothing on the disk. Only a write test erases data, whether it is the full one, the quick one or both tests in sequence, and it asks you to confirm before it starts.</p>
       </details>
       <details>
         <summary>Is it really free?</summary>
-        <p>Yes. Nothing is locked and the program never asks for money by itself. If you like, you can thank the author with a voluntary contribution.</p>
+        <p>Yes. Nothing is locked and the program never asks you for money. If you like, you can thank the author with a voluntary contribution.</p>
       </details>
       <details>
         <summary>Does the program send my data anywhere?</summary>
@@ -206,15 +211,15 @@
       </details>
       <details>
         <summary>The status is Good. Can I trust the disk?</summary>
-        <p>The status comes from the data the disk keeps about itself. Before you trust a disk with your data, run a surface test too, ideally the full one. And keep backups: no test can promise that a disk will not fail tomorrow.</p>
+        <p>The status comes from the data the disk keeps about itself. Before you trust a disk with your data, run a surface test too, ideally the full one. On an SSD a read test checks only the places that hold data; the whole SSD is checked only by the write test, which erases it. And keep backups: no test can promise that a disk will not fail tomorrow.</p>
       </details>
       <details>
         <summary>Why does a flash drive show the status Unknown?</summary>
-        <p>Flash drives, memory cards and very old disks do not provide SMART data. Only a surface test says something about their condition.</p>
+        <p>Flash drives, memory cards and very old disks as a rule do not provide SMART data. Only a surface test can tell you anything about their condition.</p>
       </details>
     </div>
-    <ul class="links">
-      <li><a href="https://github.com/PetrMlejnek/total-disk-test#readme">Full guide</a></li>
+    <ul class="links" role="list">
+      <li><a href="https://github.com/PetrMlejnek/total-disk-test/blob/main/README.md">Full guide</a></li>
       <li><a href="https://github.com/PetrMlejnek/total-disk-test">Source code on GitHub</a></li>
       <li><a href="https://github.com/PetrMlejnek/total-disk-test/issues/new/choose">Report a problem</a></li>
       <li><a href="pc-stress-test.html">Processor and memory stress test: Total PC Stress Test</a></li>
